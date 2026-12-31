@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_cfm_model.pth",
+      "run": "ov_cfm",
+      "sha256": "f494b525037537e8badab6c017b5211ddf7748cc1f1e8f0f275f681e9652296e",
+      "mb": 19.4
+    }
+  ]
+}
