@@ -1,0 +1,34 @@
+{
+  "model": "ov_cfm_s778",
+  "group": "OVD",
+  "stage": "S-train",
+  "metric": "AP50_novel",
+  "value": 0.9478101358829532,
+  "baseline": 0.008327913676261149,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2083
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 11:21:55",
+  "extra": {
+    "params": 4837702,
+    "light_reimplementation": true,
+    "data": "synthetic",
+    "seed": 778,
+    "bs": 32,
+    "images": 4000,
+    "ap50_base": 0.9352563938944906,
+    "simple_reference": 0.008327913676261149,
+    "steps_total": 16520,
+    "train_min": 9.1,
+    "peak_vram_gb": 1.83,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.40763474942678835,
+  "last10_loss": 0.011517150611413719,
+  "steps": 16520,
+  "gpu_h": 0.152,
+  "end": "2027-01-01 11:31:04"
+}
